@@ -51,5 +51,7 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Week 11.sln"
+    
+    "dotnet.defaultSolution": "Week 11.sln",
+    "dotnet.preferCSharpExtension": true
 }
