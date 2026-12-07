@@ -30,7 +30,7 @@ public class WeatherManager : MonoBehaviour
     public Color nightColor = new Color(0.25f, 0.30f, 0.50f);
     public Color twilightColor = new Color(1f, 0.55f, 0.30f);
 
-    private const string urlTemplate = "https://images.unsplash.com/photo-1792552728426-01971d490df1?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D";
+    private const string urlTemplate = "http://api.openweathermap.org/data/2.5/weather?q={0}&mode=json&units=metric&appid={1}";
 
     private void Start() {RefreshWeather();}
 
